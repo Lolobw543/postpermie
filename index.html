@@ -3,85 +3,95 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Coaching Post Permis</title>
+    <title>Coaching Post Permis - Bientot disponible</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#">Coaching Post Permis</a>
-      <nav class="nav" aria-label="Navigation principale">
-        <a href="#accompagnement">Accompagnement</a>
-        <a href="#contact">Contact</a>
-      </nav>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Coaching Post Permis">
+        <span class="brand-mark">C</span>
+        <span>Coaching Post Permis</span>
+      </a>
+      <a class="top-link" href="#notify">Etre informe</a>
     </header>
 
-    <main>
-      <section class="hero" aria-label="Accueil">
-        <div class="hero-content">
-          <p class="eyebrow">Conduire plus sereinement</p>
-          <h1>Coaching Post Permis</h1>
+    <main class="page-shell">
+      <section class="hero" aria-label="Coaching Post Permis bientot disponible">
+        <div class="hero-copy">
+          <p class="eyebrow">Nouvelle experience post permis</p>
+          <h1>Coaching Post Permis bientot disponible</h1>
           <p class="lead">
-            Un accompagnement simple, humain et progressif pour reprendre
-            confiance au volant apres l'obtention du permis.
+            Un accompagnement moderne pour reprendre confiance au volant,
+            progresser sans pression et se sentir plus serein sur la route.
           </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#contact">Me contacter</a>
-            <a class="button secondary" href="#accompagnement">Voir le coaching</a>
+
+          <form class="notify-form" id="notify" aria-label="Recevoir les informations de lancement">
+            <label for="email">Recevoir les infos de sortie</label>
+            <div class="field-row">
+              <input id="email" name="email" type="email" placeholder="Votre adresse mail" autocomplete="email" required>
+              <button type="submit">Me prevenir</button>
+            </div>
+            <p class="form-note" aria-live="polite">Laisse ton mail pour etre informe du lancement.</p>
+          </form>
+        </div>
+
+        <div class="phone-stage" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-status">
+              <span>9:41</span>
+              <span class="status-icons">||| wifi</span>
+            </div>
+            <div class="phone-title">Post Permis</div>
+            <div class="dark-card">
+              <p class="card-label">Bientot disponible</p>
+              <h2>Coaching sur mesure</h2>
+              <p>
+                Des seances simples pour reprendre les bons reflexes et
+                conduire avec plus de confiance.
+              </p>
+              <div class="chips">
+                <span>Ville</span>
+                <span>Autoroute</span>
+                <span>Stress</span>
+              </div>
+              <div class="mini-road">
+                <img src="assets/route.svg" alt="">
+              </div>
+              <div class="mock-input">Votre adresse mail</div>
+              <div class="mock-button">Etre informe</div>
+            </div>
+
+            <div class="light-card">
+              <h3>Ce qui arrive</h3>
+              <p>Confiance, conseils pratiques et progression a ton rythme.</p>
+            </div>
           </div>
         </div>
-        <img class="hero-image" src="assets/route.svg" alt="Route stylisee au coucher du soleil">
       </section>
 
-      <section class="section" id="accompagnement">
-        <div class="section-heading">
-          <p class="eyebrow">Accompagnement</p>
-          <h2>Un coaching clair, adapte a ton niveau</h2>
-          <p>
-            L'objectif est de t'aider a retrouver des automatismes, de la
-            confiance et une conduite plus tranquille au quotidien.
-          </p>
-        </div>
-
-        <div class="features">
-          <article class="feature-card">
-            <span class="feature-number">01</span>
-            <h3>Reprendre confiance</h3>
-            <p>Des seances calmes pour revoir les bases et avancer sans pression.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-number">02</span>
-            <h3>Gerer les situations</h3>
-            <p>Ville, rond-points, stationnement ou autoroute: on travaille ce qui bloque.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-number">03</span>
-            <h3>Progresser simplement</h3>
-            <p>Un rythme accessible, avec des conseils concrets pour conduire seul.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="highlight">
-        <div>
-          <p class="eyebrow">Simple et efficace</p>
-          <h2>Un site pret a connecter a ton lien</h2>
-        </div>
-        <p>
-          Cette premiere version presente ton activite proprement sur ordinateur
-          et mobile, avec une base facile a modifier ensuite.
-        </p>
-      </section>
-
-      <section class="contact" id="contact">
-        <p class="eyebrow">Contact</p>
-        <h2>Besoin d'un accompagnement post permis ?</h2>
-        <p>Contacte-moi pour echanger et definir un coaching adapte.</p>
-        <a class="button primary" href="mailto:contact@example.com">Envoyer un message</a>
+      <section class="details" aria-label="Apercu du service">
+        <article>
+          <span>01</span>
+          <h2>Simple</h2>
+          <p>Une page claire pour presenter le projet sans en faire trop.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>Mobile d'abord</h2>
+          <p>Un rendu pense pour telephone, tout en restant propre sur ordinateur.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2>Pret a connecter</h2>
+          <p>Le formulaire pourra etre branche a ton outil e-mail quand tu veux.</p>
+        </article>
       </section>
     </main>
 
     <footer class="footer">
-      <p>Coaching Post Permis - Confiance, calme et progression.</p>
+      <p>Coaching Post Permis - lancement prochainement.</p>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
