@@ -7,90 +7,105 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Coaching Post Permis">
-        <span class="brand-mark">C</span>
-        <span>Coaching Post Permis</span>
-      </a>
-      <a class="top-link" href="#notify">Etre informe</a>
-    </header>
-
-    <main class="page-shell">
+    <main class="app">
       <section class="hero" aria-label="Coaching Post Permis bientot disponible">
-        <div class="hero-copy">
-          <p class="eyebrow">Nouvelle experience post permis</p>
-          <h1>Coaching Post Permis bientot disponible</h1>
+        <img class="hero-car" src="assets/hero-car.png" alt="Voiture blanche sur une route de montagne">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="brand">Coaching Post Permis</p>
+          <h1>Reprenez <span>confiance.</span> Roulez serein.</h1>
           <p class="lead">
-            Un accompagnement moderne pour reprendre confiance au volant,
-            progresser sans pression et se sentir plus serein sur la route.
+            Un accompagnement sur mesure pour des conducteurs plus confiants.
           </p>
-
-          <form class="notify-form" id="notify" aria-label="Recevoir les informations de lancement">
-            <label for="email">Recevoir les infos de sortie</label>
-            <div class="field-row">
-              <input id="email" name="email" type="email" placeholder="Votre adresse mail" autocomplete="email" required>
-              <button type="submit">Me prevenir</button>
-            </div>
-            <p class="form-note" aria-live="polite">Laisse ton mail pour etre informe du lancement.</p>
-          </form>
-        </div>
-
-        <div class="phone-stage" aria-hidden="true">
-          <div class="phone">
-            <div class="phone-status">
-              <span>9:41</span>
-              <span class="status-icons">||| wifi</span>
-            </div>
-            <div class="phone-title">Post Permis</div>
-            <div class="dark-card">
-              <p class="card-label">Bientot disponible</p>
-              <h2>Coaching sur mesure</h2>
-              <p>
-                Des seances simples pour reprendre les bons reflexes et
-                conduire avec plus de confiance.
-              </p>
-              <div class="chips">
-                <span>Ville</span>
-                <span>Autoroute</span>
-                <span>Stress</span>
-              </div>
-              <div class="mini-road">
-                <img src="assets/route.svg" alt="">
-              </div>
-              <div class="mock-input">Votre adresse mail</div>
-              <div class="mock-button">Etre informe</div>
-            </div>
-
-            <div class="light-card">
-              <h3>Ce qui arrive</h3>
-              <p>Confiance, conseils pratiques et progression a ton rythme.</p>
-            </div>
+          <div class="soon-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+            <span>Bient&ocirc;t disponible</span>
           </div>
         </div>
       </section>
 
-      <section class="details" aria-label="Apercu du service">
+      <section class="city-card liquid-card" aria-label="Disponibilite en ville">
+        <div class="icon-bubble">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-5.1 7-11a7 7 0 0 0-14 0c0 5.9 7 11 7 11Z"></path>
+            <circle cx="12" cy="10" r="2.4"></circle>
+          </svg>
+        </div>
+        <div>
+          <p class="section-label">Bient&ocirc;t chez vous</p>
+          <h2>Dans votre ville</h2>
+          <p>
+            Nous preparons l'arrivee de notre service de coaching post-permis
+            pres de chez vous.
+          </p>
+        </div>
+        <div class="map-orb">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-5.1 7-11a7 7 0 0 0-14 0c0 5.9 7 11 7 11Z"></path>
+            <circle cx="12" cy="10" r="2.4"></circle>
+          </svg>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Les avantages">
         <article>
-          <span>01</span>
-          <h2>Simple</h2>
-          <p>Une page claire pour presenter le projet sans en faire trop.</p>
+          <div class="icon-bubble small">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 5 6v5c0 4.2 2.8 7.8 7 10 4.2-2.2 7-5.8 7-10V6l-7-3Z"></path>
+              <path d="m9 12 2 2 4-5"></path>
+            </svg>
+          </div>
+          <h3>Confiance</h3>
+          <p>Retrouvez l'assurance au volant.</p>
         </article>
         <article>
-          <span>02</span>
-          <h2>Mobile d'abord</h2>
-          <p>Un rendu pense pour telephone, tout en restant propre sur ordinateur.</p>
+          <div class="icon-bubble small">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="M12 4v4M12 16v4M4 12h4M16 12h4"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </div>
+          <h3>Sur mesure</h3>
+          <p>Des seances adaptees a vos besoins.</p>
         </article>
         <article>
-          <span>03</span>
-          <h2>Pret a connecter</h2>
-          <p>Le formulaire pourra etre branche a ton outil e-mail quand tu veux.</p>
+          <div class="icon-bubble small">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 8.5c0 5-8.5 10-8.5 10s-8.5-5-8.5-10A4.8 4.8 0 0 1 12 5a4.8 4.8 0 0 1 8.5 3.5Z"></path>
+            </svg>
+          </div>
+          <h3>Proche de vous</h3>
+          <p>Bient&ocirc;t disponible dans votre ville.</p>
         </article>
       </section>
-    </main>
 
-    <footer class="footer">
-      <p>Coaching Post Permis - lancement prochainement.</p>
-    </footer>
+      <section class="notify liquid-card" aria-label="Etre informe du lancement">
+        <div class="mail-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+            <path d="m4 7 8 6 8-6"></path>
+          </svg>
+        </div>
+        <div class="notify-copy">
+          <h2>Soyez inform&eacute; en avant-premi&egrave;re</h2>
+          <p>Laissez votre e-mail pour &ecirc;tre notifi&eacute; du lancement dans votre ville.</p>
+        </div>
+        <form class="notify-form" id="notify" aria-label="Recevoir les informations de lancement">
+          <input id="email" name="email" type="email" placeholder="Votre adresse e-mail" autocomplete="email" required>
+          <button type="submit" aria-label="Me prevenir">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+          </button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
 
     <script src="script.js"></script>
   </body>
