@@ -7,12 +7,81 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="page">
-      <section class="intro" aria-label="Accueil">
+    <header class="site-header">
+      <a class="brand" href="#">Coaching Post Permis</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#accompagnement">Accompagnement</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Accueil">
+        <div class="hero-content">
+          <p class="eyebrow">Conduire plus sereinement</p>
+          <h1>Coaching Post Permis</h1>
+          <p class="lead">
+            Un accompagnement simple, humain et progressif pour reprendre
+            confiance au volant apres l'obtention du permis.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Me contacter</a>
+            <a class="button secondary" href="#accompagnement">Voir le coaching</a>
+          </div>
+        </div>
         <img class="hero-image" src="assets/route.svg" alt="Route stylisee au coucher du soleil">
-        <h1>Coaching Post Permis</h1>
-        <p>Un accompagnement simple pour reprendre confiance sur la route.</p>
+      </section>
+
+      <section class="section" id="accompagnement">
+        <div class="section-heading">
+          <p class="eyebrow">Accompagnement</p>
+          <h2>Un coaching clair, adapte a ton niveau</h2>
+          <p>
+            L'objectif est de t'aider a retrouver des automatismes, de la
+            confiance et une conduite plus tranquille au quotidien.
+          </p>
+        </div>
+
+        <div class="features">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Reprendre confiance</h3>
+            <p>Des seances calmes pour revoir les bases et avancer sans pression.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Gerer les situations</h3>
+            <p>Ville, rond-points, stationnement ou autoroute: on travaille ce qui bloque.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Progresser simplement</h3>
+            <p>Un rythme accessible, avec des conseils concrets pour conduire seul.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="highlight">
+        <div>
+          <p class="eyebrow">Simple et efficace</p>
+          <h2>Un site pret a connecter a ton lien</h2>
+        </div>
+        <p>
+          Cette premiere version presente ton activite proprement sur ordinateur
+          et mobile, avec une base facile a modifier ensuite.
+        </p>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Besoin d'un accompagnement post permis ?</h2>
+        <p>Contacte-moi pour echanger et definir un coaching adapte.</p>
+        <a class="button primary" href="mailto:contact@example.com">Envoyer un message</a>
       </section>
     </main>
+
+    <footer class="footer">
+      <p>Coaching Post Permis - Confiance, calme et progression.</p>
+    </footer>
   </body>
 </html>
